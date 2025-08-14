@@ -20,7 +20,10 @@
     "rimraf": "^1.0.9"
   },
   "devDependencies": {
+    "@chainlink/contracts": "^1.2.0",
+    "@chainlink/env-enc": "^1.0.5",
     "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "dotenv": "^17.2.1",
     "hardhat": "^2.26.3"
   },
   "keywords": []
